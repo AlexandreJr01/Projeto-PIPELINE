@@ -32,3 +32,6 @@ Durante a execução, o simulador é capaz de:
 1. Compile o código com o compilador de sua preferência:
    ```bash
    gcc Pipeline_MAIN.c Pipeline_TAD.c -o PIPE -lncurses -lm
+2. Execute o programa
+   ```bash
+   ./PIPE
